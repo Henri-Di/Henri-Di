@@ -1,5 +1,5 @@
 # 👨‍💻 Matheus Diamantino
-### Fullstack Developer | React • Laravel • Symfony • API Architecture
+### Fullstack Developer | Laravel • Symfony • React • TypeScript • JavaScript
 
 <p align="center">
 
@@ -11,66 +11,83 @@
 
 <p align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com/?color=7F52FF&size=30&center=true&vCenter=true&width=900&lines=Fullstack+Developer;React+%7C+Laravel+%7C+Symfony;Building+scalable+applications;Clean+Architecture+Enthusiast;API+%26+Systems+Engineering">
+<img src="https://readme-typing-svg.herokuapp.com/?color=7F52FF&size=30&center=true&vCenter=true&width=900&lines=Fullstack+Developer;Laravel+%7C+Symfony+%7C+React;TypeScript+%7C+JavaScript;API+Architecture+%26+Scalable+Systems;Clean+Code+Enthusiast">
 
 </p>
 
 ---
 
 <p align="center">
-
-Fullstack Developer focused on building scalable applications, APIs and modern web systems.
-
+Fullstack Developer especializado em desenvolvimento de aplicações modernas utilizando <strong>Laravel, Symfony, React, TypeScript e JavaScript</strong>.
 </p>
 
 ---
 
 # 🚀 Sobre Mim
 
-Sou um **Desenvolvedor Fullstack especializado em construir aplicações modernas, robustas e escaláveis**.
+Sou um **Desenvolvedor Fullstack focado em Laravel, Symfony, React e TypeScript**, construindo aplicações modernas, escaláveis e bem estruturadas.
 
 Trabalho no desenvolvimento de **sistemas completos**, combinando:
 
-- backend robusto
-- frontend moderno
+- APIs robustas em **Laravel e Symfony**
+- interfaces modernas com **React + TypeScript**
 - arquitetura desacoplada
-- APIs REST
-- ambientes containerizados
+- boas práticas de engenharia de software
+- organização de código voltada para manutenção de longo prazo
 
-Tenho experiência na construção de **aplicações em produção**, com foco em qualidade, organização e manutenção a longo prazo.
+Tenho experiência no desenvolvimento de **plataformas web, sistemas administrativos, aplicações financeiras e ferramentas de gestão**, sempre priorizando qualidade técnica, organização e escalabilidade.
 
 ---
 
 # 🧠 Arquitetura de Software
 
-Costumo desenvolver sistemas utilizando princípios sólidos de engenharia de software.
+Os projetos que desenvolvo seguem princípios sólidos de engenharia de software.
 
 ## Padrões utilizados
 
 - Clean Architecture
 - Service Layer Pattern
-- Modular Architecture
 - API First Design
+- Modular Architecture
 - Separation of Concerns
 - Domain-driven separation
 
 ---
 
-## Estrutura típica de backend
+## Arquitetura típica de backend (Laravel / Symfony)
 
 ```text
+HTTP Request
+      │
+      ▼
 Controller
-   │
-   ▼
+      │
+      ▼
 Service Layer
-   │
-   ▼
+      │
+      ▼
 Domain Logic
-   │
-   ▼
+      │
+      ▼
 Repository / ORM
-   │
-   ▼
+      │
+      ▼
+Database
+```
+
+---
+
+## Arquitetura Fullstack
+
+```text
+React Application
+        │
+        │ REST API
+        ▼
+Laravel / Symfony API
+        │
+        │ ORM
+        ▼
 Database
 ```
 
@@ -78,17 +95,36 @@ Database
 
 # 🛠️ Stack Tecnológica
 
+## ⚙️ Backend
+
+Foco principal em desenvolvimento backend com **Laravel e Symfony**.
+
+- PHP
+- Laravel
+- Symfony
+- APIs REST
+- Autenticação JWT
+- Form Requests / Validation
+- Arquitetura baseada em serviços
+- Eloquent ORM / Doctrine
+- Design modular
+
+---
+
 ## 💻 Frontend
 
-Tecnologias utilizadas para construção de interfaces modernas:
+Construção de interfaces modernas utilizando **React, TypeScript e JavaScript**.
 
 - React
 - TypeScript
+- JavaScript
+- Vite
 - TailwindCSS
 - SCSS
 - CSS
 - Bootstrap
-- Vite
+
+Arquitetura típica:
 
 ```text
 UI Layer
@@ -105,29 +141,16 @@ API Client
 
 ---
 
-## ⚙️ Backend
-
-Tecnologias utilizadas para desenvolvimento backend:
-
-- PHP
-- Laravel
-- Symfony
-- APIs REST
-- Autenticação JWT
-- Arquitetura baseada em serviços
-- Validações robustas
-
----
-
 ## 🗄️ Banco de Dados
 
-Experiência com bancos relacionais e modelagem:
+Experiência com bancos relacionais e modelagem de dados:
 
 - MySQL
 - PostgreSQL
 - SQL Server
-- Modelagem relacional
-- Índices e otimização de performance
+- modelagem relacional
+- otimização de queries
+- índices e performance
 
 ```text
 Application
@@ -136,7 +159,7 @@ Application
 ORM Layer
    │
    ▼
-Database Engine
+Database
 ```
 
 ---
@@ -145,9 +168,9 @@ Database Engine
 
 - Docker
 - Docker Compose
-- CI/CD
 - Deploy automatizado
-- Infraestrutura cloud
+- ambientes containerizados
+- pipelines CI/CD
 
 ---
 
@@ -162,10 +185,10 @@ Ferramentas utilizadas no fluxo de desenvolvimento:
 - Insomnia
 - VS Code
 - Linux
-- GitHub Actions
-- CI/CD Pipelines
 - Composer
-- NPM / PNPM
+- NPM
+- PNPM
+- GitHub Actions
 
 ---
 
@@ -210,11 +233,15 @@ GitHub Stats
 
 # 🚀 Projetos em Destaque
 
-## 💸 ClearSheet — Plataforma Financeira
+Abaixo estão alguns projetos que demonstram minha experiência com **Laravel, Symfony, React, TypeScript e JavaScript**.
+
+---
+
+# 💸 ClearSheet — Plataforma Financeira
 
 Sistema moderno de gestão financeira com arquitetura desacoplada.
 
-Tecnologias:
+## Stack
 
 - React
 - TypeScript
@@ -222,58 +249,118 @@ Tecnologias:
 - PostgreSQL
 - TailwindCSS
 
-Arquitetura do sistema:
+## Arquitetura
 
 ```text
 Frontend (React)
        │
-       │ HTTP REST
+       │ REST API
        ▼
 Backend (Laravel)
        │
        │ ORM
        ▼
-Database (PostgreSQL)
+PostgreSQL
 ```
 
-Fluxo da aplicação:
+## Fluxo da aplicação
 
 ```text
-User Interaction
-        │
-        ▼
-React Components
-        │
-        ▼
+User
+ │
+ ▼
+React Interface
+ │
+ ▼
 API Client
-        │
-        ▼
+ │
+ ▼
 Laravel API
-        │
-        ▼
+ │
+ ▼
 Database
 ```
 
-<p>
+---
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Henri-Di&repo=ClearSheet&theme=tokyonight" />
+# 📦 Sistema de Inventário da Caixa
 
-</p>
+Sistema desenvolvido para controle de inventário, organização de ativos e gestão operacional.
+
+## Estrutura
+
+```text
+Inventory System
+      │
+      ├── Items
+      ├── Movements
+      ├── Validation
+      ├── Reporting
+      └── Persistence
+```
+
+## Fluxo
+
+```text
+Cadastro de item
+      │
+      ▼
+Validação
+      │
+      ▼
+Persistência
+      │
+      ▼
+Consulta / Atualização
+```
 
 ---
 
-## 🌐 Portfólio Profissional
+# ☁️ BandsCloud
 
-Portfólio desenvolvido para apresentar projetos, arquitetura de sistemas e experiências profissionais.
+Projeto voltado para plataforma web moderna utilizando arquitetura modular.
 
-Tecnologias:
+## Estrutura
+
+```text
+BandsCloud
+   │
+   ├── Frontend
+   ├── API
+   ├── Domain Modules
+   ├── Authentication
+   └── Data Persistence
+```
+
+## Fluxo
+
+```text
+Usuário
+   │
+   ▼
+Interface React
+   │
+   ▼
+API Backend
+   │
+   ▼
+Database
+```
+
+---
+
+# 🌐 Portfólio Profissional
+
+Portfólio desenvolvido com React e TypeScript para apresentação profissional.
+
+## Stack
 
 - React
 - TypeScript
 - Vite
 - TailwindCSS
 
-Estrutura:
+## Estrutura
 
 ```text
 Portfolio
@@ -282,20 +369,20 @@ Portfolio
 ├── Pages
 ├── Hooks
 ├── Styles
-└── API Integrations
+└── API
 ```
 
-<p>
+## Acesso
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Henri-Di&repo=portfolio-fullstack&theme=tokyonight" />
-
-</p>
+```text
+https://portifolio-matheus-diamantino.onrender.com/
+```
 
 ---
 
 # 📚 Organização dos Repositórios
 
-Meus projetos geralmente seguem uma estrutura organizada:
+Meus projetos seguem uma estrutura organizada voltada para manutenção e escalabilidade.
 
 ```text
 project
@@ -319,13 +406,6 @@ project
 └── README.md
 ```
 
-Essa organização facilita:
-
-- manutenção
-- escalabilidade
-- separação de responsabilidades
-- evolução do sistema
-
 ---
 
 # 🧩 Fluxo típico de aplicações
@@ -337,13 +417,13 @@ User
 Browser
  │
  ▼
-Frontend (React)
+React Application
  │
  ▼
 HTTP Request
  │
  ▼
-Backend API
+Laravel / Symfony API
  │
  ▼
 Service Layer
@@ -354,50 +434,37 @@ Database
 
 ---
 
-# 📊 Development Metrics
-
-Indicadores técnicos presentes nos projetos:
-
-- APIs REST bem estruturadas
-- arquitetura modular
-- containerização com Docker
-- pipelines de deploy
-- documentação técnica
-- organização de código
-- separação de responsabilidades
-
----
-
 # 🌱 Atualmente estou
 
-- aprofundando conhecimentos em **React avançado**
-- desenvolvendo sistemas com **Laravel e Symfony**
-- explorando práticas de **DevOps**
-- construindo aplicações com **arquitetura desacoplada**
+- aprofundando conhecimentos em **Laravel**
+- desenvolvendo aplicações robustas com **Symfony**
+- construindo interfaces modernas com **React + TypeScript**
+- explorando arquitetura de APIs escaláveis
+- aprimorando práticas de **DevOps e deploy**
 
 ---
 
 # 📫 Contato
 
-Portfólio:
+Portfólio
 
 ```
 https://portifolio-matheus-diamantino.onrender.com/
 ```
 
-LinkedIn:
+LinkedIn
 
 ```
 https://www.linkedin.com/in/matheus-diamantino-952b3121a/
 ```
 
-GitHub:
+GitHub
 
 ```
 https://github.com/Henri-Di
 ```
 
-Email:
+Email
 
 ```
 matheus.diamantino20@gmail.com
@@ -420,6 +487,6 @@ matheus.diamantino20@gmail.com
 
 # 🚀 Obrigado pela visita
 
-Se quiser conversar sobre **tecnologia, projetos ou oportunidades**, fique à vontade para entrar em contato.
+Se quiser conversar sobre **Laravel, Symfony, React, TypeScript ou desenvolvimento de sistemas**, fique à vontade para entrar em contato.
 
 Vamos construir coisas incríveis juntos.
