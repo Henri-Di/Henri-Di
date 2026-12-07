@@ -1,0 +1,7 @@
+# Studio M&D - GH-P02.1
+*.md text eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
