@@ -189,7 +189,7 @@ My technical interests include reliable asynchronous workflows, secure multi-ten
   <br />
 
   <a href="https://matheusdiamantino.com/">
-    <img src="./assets/dex/dex-transparent.png" width="190" alt="Dex - Original Studio M&D mascot" />
+    <img src="./assets/dex/dex-2.0.png" width="190" alt="Dex - Original Studio M&D mascot" />
   </a>
 
   <h3>Engineered by Studio M&D</h3>
